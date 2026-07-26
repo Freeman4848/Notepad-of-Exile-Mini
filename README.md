@@ -52,12 +52,22 @@ Use `RESET_NOE_COMPLETELY.cmd` only when replacing an older test build.
 Terminal alternative:
 
 ```bash
-chmod +x Notepad-of-Exile-Mini.AppImage
-./Notepad-of-Exile-Mini.AppImage
+chmod +x Notepad-of-Exile-Mini-Linux-x86_64.AppImage
+./Notepad-of-Exile-Mini-Linux-x86_64.AppImage
 ```
 
-`LOAD` uses the standard `zenity` file picker. If `LOAD` does nothing, install
-the `zenity` package. The tray requires AppIndicator/StatusNotifier support.
+Optional application-menu icon:
+
+1. Download `install-linux-shortcut.sh` beside the AppImage.
+2. Run:
+
+```bash
+chmod +x install-linux-shortcut.sh
+./install-linux-shortcut.sh
+```
+
+`LOAD` uses the native desktop file picker; `zenity` is not required.
+The tray requires AppIndicator/StatusNotifier support.
 
 ## Hotkeys
 
