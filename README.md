@@ -7,6 +7,13 @@ links, and build notes visible without constant Alt-Tabbing.
 
 > This application is for Path of Exile 1 only. It does not support PoE 2.
 
+## Download
+
+[![Download Linux AppImage](https://img.shields.io/badge/Download-Linux%20AppImage-2ea44f?style=for-the-badge&logo=linux)](https://github.com/Freeman4848/Notepad-of-Exile-Mini/releases/download/v0.1.0-linux/Notepad-of-Exile-Mini-Linux-x86_64.AppImage)
+
+**Linux x86_64 · v0.1.0**  
+Windows release is pending Microsoft false-positive review.
+
 ## Screenshots
 
 ### Passive tree and gems for the selected leveling stage
