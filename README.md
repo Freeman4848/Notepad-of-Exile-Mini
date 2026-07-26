@@ -9,7 +9,11 @@ links, and build notes visible without constant Alt-Tabbing.
 
 ## Download
 
-[![Download Linux AppImage](https://img.shields.io/badge/Download-Linux%20AppImage-2ea44f?style=for-the-badge&logo=linux)](https://github.com/Freeman4848/Notepad-of-Exile-Mini/releases/download/v0.1.0-linux/Notepad-of-Exile-Mini-Linux-x86_64.AppImage)
+<p align="center">
+  <a href="https://github.com/Freeman4848/Notepad-of-Exile-Mini/releases/download/v0.1.0-linux/Notepad-of-Exile-Mini-Linux-x86_64.AppImage">
+    <img src="assets/download-linux.svg" width="900" alt="Download for Linux">
+  </a>
+</p>
 
 **Linux x86_64 · v0.1.0**  
 Windows release is pending Microsoft false-positive review.
