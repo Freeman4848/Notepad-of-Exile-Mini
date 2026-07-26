@@ -2,7 +2,7 @@
 name = "noe-mini"
 version = "0.1.0"
 edition = "2021"
-description = "Compact Path of Building overlay for Path of Exile 1"
+description = "Passive Tree and Skill Gems Overlay for Path of Exile 1"
 license = "MIT"
 build = "build.rs"
 
@@ -45,6 +45,6 @@ winresource = "0.1.31"
 
 [package.metadata.winresource]
 ProductName = "Notepad of Exile Mini"
-FileDescription = "Path of Building overlay for Path of Exile 1"
+FileDescription = "Passive Tree and Skill Gems Overlay for Path of Exile 1"
 OriginalFilename = "Notepad-of-Exile-Mini.exe"
 LegalCopyright = "Copyright 2026 Andy and contributors"

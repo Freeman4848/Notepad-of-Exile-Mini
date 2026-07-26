@@ -1,8 +1,9 @@
 # Notepad of Exile Mini
 
-A compact always-on-top Path of Building overlay for **Path of Exile 1**.
-It keeps passive-tree stages, gems, links, and PoB notes visible without
-constant Alt-Tabbing.
+**Passive Tree and Skill Gems Overlay for Path of Exile 1**
+
+A compact always-on-top leveling overlay. It keeps passive-tree stages, gems,
+links, and build notes visible without constant Alt-Tabbing.
 
 > This application is for Path of Exile 1 only. It does not support PoE 2.
 
