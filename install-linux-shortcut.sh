@@ -28,4 +28,14 @@ install -m 644 \
   "$HOME/.local/share/icons/hicolor/scalable/apps/noe-mini.svg"
 
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
-echo "Installed: Notepad of Exile Mini"
+
+desktop="$(xdg-user-dir DESKTOP 2>/dev/null || true)"
+if test -d "$desktop"; then
+  install -m 755 \
+    "$HOME/.local/share/applications/noe-mini.desktop" \
+    "$desktop/Notepad of Exile Mini.desktop"
+  gio set "$desktop/Notepad of Exile Mini.desktop" \
+    metadata::trusted true 2>/dev/null || true
+fi
+
+echo "Installed: application menu and desktop shortcut"

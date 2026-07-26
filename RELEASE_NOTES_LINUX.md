@@ -23,13 +23,12 @@ chmod +x Notepad-of-Exile-Mini-Linux-x86_64.AppImage
 ./Notepad-of-Exile-Mini-Linux-x86_64.AppImage
 ```
 
-### Install application-menu icon
+### Install application-menu and desktop icons
 
 Download `install-linux-shortcut.sh` from this release beside the AppImage:
 
 ```bash
-chmod +x install-linux-shortcut.sh
-./install-linux-shortcut.sh
+bash install-linux-shortcut.sh
 ```
 
 [VirusTotal: 0/64](https://www.virustotal.com/gui/file/d4d3799cc9d8894a2e8db7854d269582c8f7413c94f91f2cedd0fc6c427962da)

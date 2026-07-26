@@ -56,14 +56,13 @@ chmod +x Notepad-of-Exile-Mini-Linux-x86_64.AppImage
 ./Notepad-of-Exile-Mini-Linux-x86_64.AppImage
 ```
 
-Optional application-menu icon:
+Optional application-menu and desktop icons:
 
 1. Download `install-linux-shortcut.sh` beside the AppImage.
 2. Run:
 
 ```bash
-chmod +x install-linux-shortcut.sh
-./install-linux-shortcut.sh
+bash install-linux-shortcut.sh
 ```
 
 `LOAD` uses the native desktop file picker; `zenity` is not required.
