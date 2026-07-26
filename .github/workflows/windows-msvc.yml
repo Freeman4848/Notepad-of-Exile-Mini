@@ -1,0 +1,38 @@
+name: Windows MSVC
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Build
+        run: cargo build --release --bin notepad_on_top
+
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force package/resources
+          Copy-Item target/release/notepad_on_top.exe package/Notepad-of-Exile-Mini.exe
+          Copy-Item data/tree_3_28_pob_lua.json package/resources/
+          Copy-Item data/poe1_gems_v328.json package/resources/
+          Copy-Item RESET_NOE_COMPLETELY.cmd package/
+          Copy-Item README.md,LICENSE package/
+          $hash = (Get-FileHash package/Notepad-of-Exile-Mini.exe -Algorithm SHA256).Hash
+          "$hash  Notepad-of-Exile-Mini.exe" | Set-Content package/SHA256SUMS.txt
+          Compress-Archive package/* Notepad-of-Exile-Mini-Windows-MSVC.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Notepad-of-Exile-Mini-Windows-MSVC
+          path: |
+            package/
+            Notepad-of-Exile-Mini-Windows-MSVC.zip
