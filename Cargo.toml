@@ -1,0 +1,38 @@
+[package]
+name = "noe-mini"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+arboard = "3.4"
+ab_glyph = "0.2"
+eframe = "0.27"
+egui = "0.27"
+global-hotkey = "0.7"
+image = { version = "0.25", default-features = false, features = ["png"] }
+imageproc = { version = "0.25", default-features = false }
+roxmltree = "0.20"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+ksni = { version = "0.3", features = ["blocking"] }
+rfd = { version = "0.17.2", default-features = false, features = ["xdg-portal"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+rfd = { version = "0.17.2", default-features = false, features = ["common-controls-v6"] }
+tray-icon = "0.24.1"
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[[bin]]
+name = "notepad_on_top"
+path = "src/bin/notepad_on_top.rs"
+
+[[bin]]
+name = "micro_noe_tray"
+path = "src/bin/micro_noe_tray.rs"
