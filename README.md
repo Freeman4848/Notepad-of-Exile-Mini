@@ -10,13 +10,18 @@ links, and build notes visible without constant Alt-Tabbing.
 ## Download
 
 <p align="center">
-  <a href="https://github.com/Freeman4848/Notepad-of-Exile-Mini/releases/download/v0.1.0-linux/Notepad-of-Exile-Mini-Linux-x86_64.AppImage">
+  <a href="https://github.com/Freeman4848/Notepad-of-Exile-Mini/releases/download/v0.1.0/Notepad-of-Exile-Mini-Windows-x86_64.zip">
+    <img src="assets/download-windows.svg" width="900" alt="Download for Windows">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Freeman4848/Notepad-of-Exile-Mini/releases/download/v0.1.0/Notepad-of-Exile-Mini-Linux-x86_64.AppImage">
     <img src="assets/download-linux.svg" width="900" alt="Download for Linux">
   </a>
 </p>
 
-**Linux x86_64 · v0.1.0**  
-Windows release is pending Microsoft false-positive review.
+**Windows 10/11 x86_64 and Linux x86_64 · v0.1.0**
 
 ## Screenshots
 
@@ -108,7 +113,7 @@ files.
 ### VirusTotal
 
 - [Linux AppImage: 0/64](https://www.virustotal.com/gui/file/d4d3799cc9d8894a2e8db7854d269582c8f7413c94f91f2cedd0fc6c427962da)
-- Windows x64: Microsoft false-positive review pending.
+- [Windows x64: 0 detections](https://www.virustotal.com/gui/file/3a6f9680e95dc1a1be6759b884743289d50697ac2c58f1f291047fa69ac5e09e)
 
 ## License
 
